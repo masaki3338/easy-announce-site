@@ -25,3 +25,5 @@ Vercel CLIを使う場合は、このフォルダで `vercel` を実行します
 
 - Webアプリ: https://easy-announce-p.vercel.app/
 - Google Play: https://play.google.com/store/apps/details?id=com.easyannounce.pony
+
+- Instagram: https://www.instagram.com/easyannounce
