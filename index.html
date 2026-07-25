@@ -4,44 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0f6b3d" />
-  <meta name="description" content="無料で使える少年野球のアナウンス支援アプリ「Easyアナウンス」。表示された文言を読むだけで、試合前案内、スタメン発表、選手交代、投球数管理などを簡単に行えます。" />
-  <meta property="og:title" content="Easyアナウンス｜無料で使える野球アナウンス支援アプリ" />
-  <meta property="og:description" content="無料で使えて、読む文言が画面に表示されるから、初めてのアナウンス当番でも安心。" />
+  <meta name="description" content="中学硬式野球のポニーリーグとボーイズリーグに対応した、無料の野球アナウンス支援アプリ「Easyアナウンス」。表示された文言を読むだけで、試合前案内、スタメン発表、選手交代、投球数管理などを簡単に行えます。" />
+  <meta property="og:title" content="Easyアナウンス｜中学硬式ポニーリーグ・ボーイズリーグ対応" />
+  <meta property="og:description" content="中学硬式野球のポニーリーグ・ボーイズリーグに対応。無料で使えて、表示された文言を読むだけだから、初めてのアナウンス当番でも安心。" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Easyアナウンス" />
   <link rel="canonical" href="https://easy-announce-site.vercel.app/" />
-  <title>Easyアナウンス｜少年野球の無料アナウンス支援アプリ</title>
+  <title>Easyアナウンス｜中学硬式ポニーリーグ・ボーイズリーグ対応</title>
   <link rel="stylesheet" href="./styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://easy-announce-site.vercel.app/#website",
-        "url": "https://easy-announce-site.vercel.app/",
-        "name": "Easyアナウンス",
-        "alternateName": [
-          "野球アナウンス支援 Easyアナウンス",
-          "Easy Announce"
-        ],
-        "inLanguage": "ja-JP"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://easy-announce-site.vercel.app/#app",
-        "name": "Easyアナウンス",
-        "url": "https://easy-announce-site.vercel.app/",
-        "applicationCategory": "SportsApplication",
-        "operatingSystem": "Android, iOS, iPadOS, Web",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "JPY"
-        },
-        "description": "Easyアナウンスは、少年野球や中学硬式野球のアナウンス当番を支援する無料アプリです。試合前アナウンス、打者案内、守備交代、投球数管理をスマホ・タブレットで簡単に行えます。"
-      }
-    ]
+    "@type": "SoftwareApplication",
+    "name": "Easyアナウンス",
+    "applicationCategory": "SportsApplication",
+    "operatingSystem": "Android, iOS, iPadOS, Web",
+    "audience": {"@type":"Audience","audienceType":"中学硬式野球チーム・保護者"},
+    "keywords": "Easyアナウンス, 中学硬式野球, ポニーリーグ, ボーイズリーグ, 野球アナウンス",
+    "offers": {"@type":"Offer","price":"0","priceCurrency":"JPY"},
+    "description": "中学硬式野球のポニーリーグとボーイズリーグに対応した、無料の野球アナウンス支援アプリです。"
   }
   </script>
 </head>
@@ -67,10 +48,11 @@
     <section class="hero section">
       <div class="hero-copy">
         <div class="free-badge" aria-label="無料で利用できます"><strong>利用料 0円</strong><span>無料で使えます</span></div>
-        <p class="eyebrow">スマホひとつで、アナウンス当番をサポート</p>
-        <h1><span>Easyアナウンス</span>で、<br>野球のアナウンス当番をもっと簡単に。</h1>
-        <p class="lead"><strong>無料で使える</strong>野球アナウンス支援アプリです。表示された文言を読むだけ。スマホ・タブレットで、試合前案内、打者案内、守備交代、投球数管理まで分かりやすくサポートします。</p>
+        <p class="eyebrow">中学硬式野球｜ポニーリーグ・ボーイズリーグ対応</p>
+        <h1>中学硬式野球のアナウンス当番を<br><span>もっと簡単に。</span></h1>
+        <p class="lead"><strong>中学硬式野球のポニーリーグとボーイズリーグに対応</strong>した、無料の野球アナウンス支援アプリです。表示された文言を読むだけ。スマホ・タブレットで、試合前案内、打者案内、守備交代、投球数管理まで分かりやすくサポートします。</p>
         <ul class="hero-points">
+          <li><strong>中学硬式ポニーリーグ・ボーイズリーグに対応</strong></li>
           <li><strong>無料・会員登録なし</strong>ですぐに使える</li>
           <li>ふりがな・背番号登録に対応</li>
           <li>試合前案内、打者案内、守備交代、投球数管理をサポート</li>
@@ -119,6 +101,19 @@
       </div>
     </section>
 
+    <section class="league-section section" id="leagues" aria-labelledby="league-title">
+      <div class="section-heading">
+        <p class="eyebrow">対応リーグ</p>
+        <h2 id="league-title">中学硬式野球の<br>ポニーリーグ・ボーイズリーグに対応</h2>
+        <p>各リーグの試合運用を想定し、試合前アナウンス、選手交代、守備変更、投球数管理などをサポートします。</p>
+      </div>
+      <div class="cards three">
+        <article class="card"><span class="icon">⚾</span><h3>ポニーリーグ対応</h3><p>ポニーリーグの試合運用に合わせたアナウンス支援機能を利用できます。</p></article>
+        <article class="card"><span class="icon">⚾</span><h3>ボーイズリーグ対応</h3><p>ボーイズリーグの試合運用に合わせたアナウンス支援機能を利用できます。</p></article>
+        <article class="card"><span class="icon">📱</span><h3>リーグを選んで使用</h3><p>試合作成時にリーグを設定し、それぞれの運用に応じた機能を使えます。</p></article>
+      </div>
+    </section>
+
     <section class="problem section alt">
       <div class="section-heading">
         <p class="eyebrow">こんなお悩みありませんか？</p>
@@ -145,7 +140,7 @@
         <article class="feature"><b>05</b><div><h3>読み上げ・停止ボタン</h3><p>アナウンス文言エリアには、共通デザインの読み上げボタンと停止ボタンを配置しています。</p></div></article>
         <article class="feature"><b>06</b><div><h3>ふりがなをルビ表示</h3><p>登録した選手名のふりがなを画面上に表示し、読み間違いを減らします。</p></div></article>
         <article class="feature"><b>07</b><div><h3>1人アナウンスモード</h3><p>1人で1塁側・3塁側の両チームを担当する運用にも対応しています。</p></div></article>
-        <article class="feature"><b>08</b><div><h3>リーグ別設定</h3><p>現在はポニーリーグとボーイズリーグの運用に対応しています。</p></div></article>
+        <article class="feature"><b>08</b><div><h3>中学硬式2リーグに対応</h3><p>中学硬式野球のポニーリーグとボーイズリーグの試合運用に対応しています。</p></div></article>
       </div>
     </section>
 
@@ -247,7 +242,7 @@
         <article class="platform-card android">
           <p class="platform-name">Android</p>
           <h3>Google Playからインストール</h3>
-          <p>Google Playで「野球アナウンス支援 Easyアナウンス」をインストールしてください。</p>
+          <p>Google Playで「野球アナウンス支援 Easyアナウンス」をインストールしてください。中学硬式ポニーリーグ・ボーイズリーグに対応しています。</p>
           <a class="button primary" href="https://play.google.com/store/apps/details?id=com.easyannounce.pony" target="_blank" rel="noopener">Google Playを開く</a>
         </article>
         <article class="platform-card ios" id="ios">
@@ -358,13 +353,14 @@
         <details><summary>Q. 文字が小さくて見づらいです</summary><div class="faq-answer"><p>推奨端末は<strong>7インチ以上のタブレット</strong>です。スマートフォンでも使用可能ですが、操作性・視認性の面からタブレット利用を推奨します。</p></div></details>
         <details><summary>Q. 読み上げ音声を変更できますか？</summary><div class="faq-answer"><p>Android端末では、端末側の設定から読み上げ音声を変更できます。「設定」→「ユーザー補助」→「優先するエンジン」→「音声データをインストール」→「日本語」から、音声Ⅰ、音声Ⅱ、音声Ⅲ、音声Ⅳの4種類を選択できます。</p><p class="faq-note">※アプリ内の表示名は同じでも、端末設定で選んだ音声によって実際の読み上げ音声が変わります。</p></div></details>
         <details><summary>Q. 読み上げ音声が機械的に感じます</summary><div class="faq-answer"><p>現在は標準音声のWeb Speech APIを使用しています。今後のアップデートで、より滑らかで自然な音声へ改善予定です。</p></div></details>
+        <details><summary>Q. どのリーグに対応していますか？</summary><div class="faq-answer"><p>現在は、<strong>中学硬式野球のポニーリーグとボーイズリーグ</strong>に対応しています。試合作成時にリーグを設定して利用できます。</p></div></details>
         <details><summary>Q. 大会ごとにルールが違う場合、対応できますか？</summary><div class="faq-answer"><p>【運用設定画面】で規定投球数、タイブレークルールの変更が可能です。</p></div></details>
       </div>
     </section>
 
     <section class="final-cta section">
       <div>
-        <p class="eyebrow">無料で今すぐ始める</p>
+        <p class="eyebrow">ポニーリーグ・ボーイズリーグ対応｜無料で今すぐ始める</p>
         <h2>利用料0円・会員登録なし。<br>アナウンスの不安を減らそう！</h2>
       </div>
       <div class="cta-group">
