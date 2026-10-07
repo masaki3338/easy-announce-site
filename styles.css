@@ -195,3 +195,51 @@ footer{padding:45px max(20px,calc((100vw - 1120px)/2));background:#0d241a;color:
   .free-panel h2{font-size:32px}.free-panel>p:not(.eyebrow){font-size:16px}
   .free-points{justify-content:flex-start}.free-points span{font-size:13px}
 }
+
+
+/* Q&A section */
+.faq-answer{padding:0 0 20px;color:var(--muted)}
+.faq-answer>p:first-child{margin-top:0}
+.faq-subcard{margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:15px;background:var(--bg)}
+.faq-subcard h3{margin:0 0 8px;color:var(--text);font-size:17px}
+.faq-subcard h4{margin:14px 0 4px;color:var(--text);font-size:15px}
+.faq-subcard ul,.faq-subcard ol{margin:7px 0 0;padding-left:1.45em}
+.faq-subcard li+li{margin-top:4px}
+.faq-note{font-size:13px;color:var(--muted)!important}
+.faq-button{width:auto;min-height:44px;margin-top:14px;padding:10px 16px;font-size:14px}
+@media(max-width:560px){
+  .faq-list details{padding:0 16px}
+  .faq-list summary{font-size:16px;line-height:1.5;padding:17px 0}
+  .faq-subcard{padding:15px}
+  .faq-button{width:100%}
+}
+
+/* ===== PowerPointマスターガイド スライダー ===== */
+.master-guide-section{background:linear-gradient(180deg,#ffffff 0%,#f7faf8 100%)}
+.guide-slider{max-width:1040px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow)}
+.guide-slider-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;padding:0 4px;flex-wrap:wrap}
+.guide-counter{font-weight:900;color:var(--green-dark);background:var(--green-light);border-radius:999px;padding:6px 13px;line-height:1}
+.guide-open-link{font-weight:800;color:var(--green);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.guide-viewport{position:relative;overflow:hidden;border-radius:22px;background:#071324;border:1px solid rgba(0,0,0,.08)}
+.guide-track{display:flex;transition:transform .32s ease;touch-action:pan-y}
+.guide-slide{flex:0 0 100%;display:grid;place-items:center;background:#071324}
+.guide-slide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#071324}
+.guide-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:48px;height:72px;border:0;border-radius:16px;background:rgba(255,255,255,.88);color:#0b1f36;font-size:46px;line-height:1;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18);cursor:pointer}
+.guide-prev{left:12px}.guide-next{right:12px}
+.guide-arrow:hover{background:#fff}
+.guide-controls{display:flex;justify-content:center;gap:12px;margin:16px 0 10px}
+.guide-controls .button{min-width:130px}
+.guide-dots{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;padding:8px 4px 2px}
+.guide-dot{width:11px;height:11px;border:0;border-radius:999px;background:#cddbd3;cursor:pointer;padding:0}
+.guide-dot.active{background:var(--green);transform:scale(1.25)}
+@media(max-width:560px){
+  .master-guide-section .section-heading{text-align:left;margin-bottom:24px}
+  .guide-slider{border-radius:20px;padding:10px;margin-left:-8px;margin-right:-8px}
+  .guide-slider-top{align-items:flex-start}
+  .guide-open-link{font-size:13px}
+  .guide-viewport{border-radius:16px}
+  .guide-arrow{display:none}
+  .guide-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .guide-controls .button{min-width:0;width:100%}
+  .guide-dots{max-height:48px;overflow:auto;justify-content:flex-start;padding:8px 2px}
+}
